@@ -1,8 +1,8 @@
-# TECH_INSTITUTE — Academic & Student Management Portal
+# TECH INSTITUTE — Academic & Student Management Portal
 
 A full-stack Django web application built for **TECH_INSTITUTE**, featuring online course applications, role-based Student, Instructor, and Admin portals, automated PDF document generation with official digital stamps, and real-time **Safaricom M-Pesa Daraja (STK Push)** tuition payments.
 
-**Live Site:** [https://pythonanywhere.com](https://pythonanywhere.com)
+**Live Site:** [https://Techinstitute.pythonanywhere.com](Techinstitute.pythonanywhere.com)
 
 ---
 
